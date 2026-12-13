@@ -1,0 +1,14 @@
+# Локальные настройки, журналы и резервные копии
+.env
+.env.*
+.pgpass
+*.log
+*.dump
+*.backup
+*.sql.gz
+pgdata/
+.idea/
+.vscode/
+.atom/
+.DS_Store
+Thumbs.db
